@@ -1,4 +1,4 @@
-# Tecnologias do Back-end
+<!-- # Tecnologias do Back-end -->
 
 O back-end da aplicação está sendo desenvolvido em Python e Flask.
 

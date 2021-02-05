@@ -1,4 +1,4 @@
-# Processamento de Imagens
+<!-- # Processamento de Imagens -->
 
 O processamento das imagens de micrografia é feito utilizando a biblioteca Open-cv da linguagem python.
 

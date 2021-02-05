@@ -1,5 +1,4 @@
-# Tecnologias do Front-end
-
+<!-- # Tecnologias do Front-end -->
 Atualmente o front-end utiliza HTML, CSS e JavaScript básicos.
 
 [Front-end protótipo](https://ieeecsufabc.github.io/grain/front-end/)
