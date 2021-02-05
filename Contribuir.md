@@ -1,4 +1,4 @@
-<!-- # Como contribuir para o projeto? -->
+# Como contribuir para o projeto?
 
 ## Github Projects
 

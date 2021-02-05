@@ -1,11 +1,11 @@
 ## Sobre o Projeto
-* [Histórico do Projeto](https://github.com/ieeecsufabc/grain/wiki/Histórico-do-Projeto.md)
-* [Como Contribuir](https://github.com/ieeecsufabc/grain/wiki/Como-Contribuir.md)
+* [Histórico do Projeto](https://github.com/ieeecsufabc/grain/wiki/Hist%C3%B3rico-do-Projeto)
+* [Como Contribuir](https://github.com/ieeecsufabc/grain/wiki/Contribuir)
 
 ## Back-end
-* [Tecnologias](https://github.com/ieeecsufabc/grain/wiki/Back-end.md)
-* [Processamento de Imagens](https://github.com/ieeecsufabc/grain/wiki/Processamento-de-Imagens.md)
+* [Tecnologias](https://github.com/ieeecsufabc/grain/wiki/Back-end)
+* [Processamento de Imagens](https://github.com/ieeecsufabc/grain/wiki/Processamento-de-Imagens)
 
 ## Front-end
-* [Tecnologias](https://github.com/ieeecsufabc/grain/wiki/Front-end.md)
-* [Layouts](https://github.com/ieeecsufabc/grain/wiki/Layouts.md)
+* [Tecnologias](https://github.com/ieeecsufabc/grain/wiki/Front-end)
+* [Layouts](https://github.com/ieeecsufabc/grain/wiki/Layouts)
