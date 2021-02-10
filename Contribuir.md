@@ -4,18 +4,45 @@
 
 Existe um [quadro Kanban](https://github.com/ieeecsufabc/grain/projects/1) do projeto, com as tarefas (issues) que precisam ser realizadas.
 
-## Comandos do Github
+## Comandos Básicos do Github
 
-git clone https://github.com/ieeecsufabc/grain.git
+Com o git instalado, clone o repositório:  
+`git clone https://github.com/ieeecsufabc/grain.git` 
 
-git pull
+Para baixar as últimas atualizações:  
+`git pull`
 
-git add .
+Para adicionar arquivos editados localmente:  
+`git add .` todos os arquivos  
+`git add README.md` arquivo específico  
+`git add back-end` pasta específica  
+`git add back-end/README.md` arquivo específico dentro de pasta
 
-git add README.md
+Para realizar um commit:  
+`git commit -m "Mensagem curta mas significativa"`
 
-git add back-end/README.md
+Para subir arquivos no repositório:  
+`git push`
 
-git commit -m "Mensagem"
+## Comandos Avançados do Github
 
-git push
+Para baixar atualizações sem perder arquivos:  
+`git fetch`
+
+Criando um branch:  
+`git checkout -b front-end`
+
+Mudando para um branch:  
+`git checkout front-end` mudando para branch front-end  
+`git checkout master` voltando ao branch master
+
+Realizando push em branch:  
+`git push -u origin front-end`
+
+Realizando merge do branch no master:  
+`git chekout master` para voltar ao master  
+`git merge front-end` para realizar o merge
+
+Realizando merge do master em branch (para atualizar branch com as mudanças de master):  
+`git checkout front-end` mudando para branch front-end  
+`git merge master` para realizar o merge
