@@ -7,3 +7,5 @@ Foi desenvolvida uma API em flask para receber a imagem, realizar o processament
 Ela está hospedada no Heroku, uma plataforma na nuvem como serviço.
 
 [API Hospedada no Heroku](https://grain-count-api.herokuapp.com/)
+
+Futuramente a API será refeita no amazon AWS.
