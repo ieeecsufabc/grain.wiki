@@ -51,7 +51,7 @@ Salvando alterações não comitadas (útil para mudar de branch e então comita
 `git stash` para guardar alterações na pilha stash  
 `git stash pop` para desempilhar últimas alterações salvas   
 
-Consertando commit em branch errado:
+Consertando commit em branch errado:  
 `git checkout front-end --` mudando para branch em que o commit deveria ter sido feito  
 `git cherry-pick hash-do-commit-a-mover` adicionando commit ao branch certo  
 `git checkout master` mudando para branch em que o commit errado foi feito  
