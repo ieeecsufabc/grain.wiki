@@ -1,4 +1,4 @@
-# API pública do Grãos
+# Documentação da API do Grãos
 
 Recebe uma imagem de metalografia, realiza o processamento e retorna o número de grãos.
 
@@ -73,7 +73,7 @@ Content-Length: 6505
 
 <b> Resposta: </b>
 
-Conteúdos foram editados para facilitar a clareza.
+Conteúdos foram editados para facilitar a leitura.
 ```
 HTTP/1.1 200 OK
 Date: Fri, 13 Aug 2021 22:16:36 GMT
